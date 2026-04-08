@@ -1,0 +1,15 @@
+# Modelo y datos — pesados y privados
+model_assets/
+cache_simem/
+*.pkl
+*.csv
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credenciales
+.env
